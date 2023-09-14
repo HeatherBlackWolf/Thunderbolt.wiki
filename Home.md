@@ -1,2 +1,3 @@
 # Welcome to the Thunderbolt wiki!
-![thunderbird1a-1092x520](https://github.com/HeatherBlackWolf/Thunderbolt/assets/144280036/a78b6ba7-2797-4d7d-b8a4-7e52f5ca4030)
+
+![673847cace8255b0ba07f81ff8f34c8b](https://github.com/HeatherBlackWolf/Thunderbolt/assets/144280036/060523ac-d293-4ac7-a94c-be6535b30550)
